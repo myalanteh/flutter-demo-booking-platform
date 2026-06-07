@@ -1,0 +1,4 @@
+import 'package:flutter/material.dart';
+void main() => runApp(const PortfolioApp());
+class PortfolioApp extends StatelessWidget { const PortfolioApp({super.key}); @override Widget build(BuildContext context) { return MaterialApp(debugShowCheckedModeBanner:false,title:'Flutter Booking Platform',theme:ThemeData(useMaterial3:true),home:const HomePage()); } }
+class HomePage extends StatelessWidget { const HomePage({super.key}); @override Widget build(BuildContext context) { final items=['Dashboard','Reports','Customers','Settings']; return Scaffold(appBar:AppBar(title:const Text('Flutter Booking Platform')),body:ListView.builder(padding:const EdgeInsets.all(16),itemCount:items.length,itemBuilder:(context,index)=>Card(child:ListTile(leading:const Icon(Icons.apps),title:Text(items[index]),subtitle:const Text('Portfolio starter module'),trailing:const Icon(Icons.chevron_right))))); } }
